@@ -1,0 +1,1016 @@
+--- BLOCK 1 ---
+Nro. Remito 24,887 0 Fecha 02/01/2026 Hora 07.41 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 649.00 0.90 0.91 CP40 IGUAZU 270 135.00 139.00
+PIEDRA 6TA 260 137.01 101.00 5.60 0.20 0
+ARENA 630 331.02 314.00 5.40 0.30 0
+0 0
+0
+0
+AG1 100 27.00 27.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+
+--- BLOCK 18 ---
+Nro. Remito 24,904 0 Fecha 02/01/2026 Hora 12.14 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.40 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 526.00 0.90 0.91 CP40 IGUAZU 380 190.00 192.00
+PIEDRA 6TA 145 75.32 139.00 4.10 0.20 0
+ARENA 706 369.54 302.00 5.00 0.30 0
+0 0
+0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+10
+REMITO MAESTRO
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 19 ---
+Nro. Remito 24,905 0 Fecha 02/01/2026 Hora 12.19 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.40 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 528.00 0.90 0.91 CP40 IGUAZU 380 190.00 193.00
+PIEDRA 6TA 145 75.32 68.00 4.10 0.20 0
+ARENA 706 369.54 372.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 20 ---
+Nro. Remito 24,906 0 Fecha 02/01/2026 Hora 12.28 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.40 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 517.00 0.90 0.91 CP40 IGUAZU 380 190.00 196.00
+PIEDRA 6TA 145 75.32 121.00 4.10 0.20 0
+ARENA 706 369.54 334.00 5.00 0.30 0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+11
+REMITO MAESTRO
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 21 ---
+Nro. Remito 24,907 0 Fecha 02/01/2026 Hora 12.34 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.41 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 513.00 0.90 0.91 CP40 IGUAZU 380 190.00 190.00
+PIEDRA 6TA 145 75.32 121.00 4.10 0.20 0
+ARENA 706 369.54 328.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 22 ---
+Nro. Remito 24,908 0 Fecha 02/01/2026 Hora 12.40 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.40 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 574.00 0.90 0.91 CP40 IGUAZU 380 190.00 190.00
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+12
+REMITO MAESTRO
+PIEDRA 6TA 145 75.32 60.00 4.10 0.20 0
+ARENA 706 369.54 332.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 23 ---
+Nro. Remito 24,909 0 Fecha 02/01/2026 Hora 12.49 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.10 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 517.00 0.90 0.91 CP40 IGUAZU 380 190.00 190.00
+PIEDRA 6TA 145 75.32 122.00 4.10 0.20 0
+ARENA 706 369.54 323.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua:
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 24 ---
+Nro. Remito 24,910 0 Fecha 02/01/2026 Hora 13.26 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.39 Anulado N
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+13
+REMITO MAESTRO
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 582.00 0.90 0.91 CP40 IGUAZU 380 190.00 191.00
+PIEDRA 6TA 145 75.32 58.00 4.10 0.20 0
+ARENA 706 369.54 323.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 25 ---
+Nro. Remito 24,911 0 Fecha 02/01/2026 Hora 13.33 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.39 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 564.00 0.90 0.91 CP40 IGUAZU 380 190.00 194.00
+PIEDRA 6TA 145 75.32 60.00 4.10 0.20 0
+ARENA 706 369.54 335.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 26 ---
+Nro. Remito 24,912 0 Fecha 02/01/2026 Hora 13.41 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+14
+REMITO MAESTRO
+M3 del R 0.50 Relac. Agua/Cem 0.40 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 557.00 0.90 0.91 CP40 IGUAZU 380 190.00 190.00
+PIEDRA 6TA 145 75.32 58.00 4.10 0.20 0
+ARENA 706 369.54 370.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 27 ---
+Nro. Remito 24,913 0 Fecha 02/01/2026 Hora 13.47 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.41 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 518.00 0.90 0.91 CP40 IGUAZU 380 190.00 188.00
+PIEDRA 6TA 145 75.32 113.00 4.10 0.20 0
+ARENA 706 369.54 339.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 28 ---
+Nro. Remito 24,914 0 Fecha 02/01/2026 Hora 13.52 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+15
+REMITO MAESTRO
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.40 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 570.00 0.90 0.91 CP40 IGUAZU 380 190.00 189.00
+PIEDRA 6TA 145 75.32 54.00 4.10 0.20 0
+ARENA 706 369.54 340.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 29 ---
+Nro. Remito 24,915 0 Fecha 02/01/2026 Hora 13.57 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.40 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 559.00 0.90 0.91 CP40 IGUAZU 380 190.00 189.00
+PIEDRA 6TA 145 75.32 56.00 4.10 0.20 0
+ARENA 706 369.54 347.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 30 ---
+Nro. Remito 24,916 0 Fecha 02/01/2026 Hora 14.15 Hora Prog 11.30
+Orden Compr 9,999,999,999 Cliente 2 VIGA BN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.39 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 574.00 0.90 0.91 CP40 IGUAZU 380 190.00 190.00
+PIEDRA 6TA 145 75.32 62.00 4.10 0.20 0
+ARENA 706 369.54 323.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 10
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 31 ---
+Nro. Remito 24,917 0 Fecha 02/01/2026 Hora 14.22 Hora Prog 09.08
+Orden Compr 9,999,999,999 Cliente 5 BARANDA
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.18 Relac. Agua/Cem 0.58 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 204.28 202.00 0.90 0.91 CP40 IGUAZU 270 48.60 52.00
+PIEDRA 6TA 260 48.62 49.00 4.10 0.20 0
+ARENA 630 118.71 120.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 11.00 18.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 32 ---
+Nro. Remito 24,918 0 Fecha 02/01/2026 Hora 14.26 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 515.00 0.90 0.91 CP40 IGUAZU 380 190.00 192.00
+PIEDRA 6TA 145 75.32 128.00 4.10 0.20 0
+ARENA 706 369.54 322.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 33 ---
+Nro. Remito 24,919 0 Fecha 02/01/2026 Hora 14.33 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 530.00 0.90 0.91 CP40 IGUAZU 380 190.00 188.00
+PIEDRA 6TA 145 75.32 115.00 4.10 0.20 0
+ARENA 706 369.54 326.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 34 ---
+Nro. Remito 24,920 0 Fecha 02/01/2026 Hora 14.39 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.41 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 596.00 0.90 0.91 CP40 IGUAZU 270 135.00 141.00
+PIEDRA 6TA 260 135.06 154.00 4.10 0.20 0
+ARENA 630 329.76 277.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 30.00 39.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua:
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 35 ---
+Nro. Remito 24,921 0 Fecha 02/01/2026 Hora 14.44 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.43 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 596.00 0.90 0.91 CP40 IGUAZU 270 135.00 135.00
+PIEDRA 6TA 260 135.06 134.00 4.10 0.20 0
+ARENA 630 329.76 319.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 30.00 34.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 36 ---
+Nro. Remito 24,922 0 Fecha 02/01/2026 Hora 14.51 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 519.00 0.90 0.91 CP40 IGUAZU 380 190.00 190.00
+PIEDRA 6TA 145 75.32 125.00 4.10 0.20 0
+ARENA 706 369.54 328.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 37 ---
+Nro. Remito 24,923 0 Fecha 02/01/2026 Hora 14.56 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 513.00 0.90 0.91 CP40 IGUAZU 380 190.00 192.00
+PIEDRA 6TA 145 75.32 114.00 4.10 0.20 0
+ARENA 706 369.54 336.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 38 ---
+Nro. Remito 24,924 0 Fecha 02/01/2026 Hora 15.06 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.42 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 556.00 0.90 0.91 CP40 IGUAZU 270 135.00 142.00
+PIEDRA 6TA 260 135.06 146.00 4.10 0.20 0
+ARENA 630 329.76 333.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 30.00 38.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 2
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 39 ---
+Nro. Remito 24,925 0 Fecha 02/01/2026 Hora 15.21 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.37 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 532.00 0.90 0.91 CP40 IGUAZU 380 190.00 195.00
+PIEDRA 6TA 145 75.32 125.00 4.10 0.20 0
+ARENA 706 369.54 306.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+21
+REMITO MAESTRO
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 40 ---
+Nro. Remito 24,926 0 Fecha 02/01/2026 Hora 15.29 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.37 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 532.00 0.90 0.91 CP40 IGUAZU 380 190.00 193.00
+PIEDRA 6TA 145 75.32 118.00 4.10 0.20 0
+ARENA 706 369.54 316.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 41 ---
+Nro. Remito 24,927 0 Fecha 02/01/2026 Hora 15.35 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 571.00 0.90 0.91 CP40 IGUAZU 380 190.00 188.00
+PIEDRA 6TA 145 75.32 61.00 4.10 0.20 0
+ARENA 706 369.54 335.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+22
+REMITO MAESTRO
+Código Chofer: Agregó Agua: 6
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 42 ---
+Nro. Remito 24,928 0 Fecha 02/01/2026 Hora 15.41 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.36 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 523.00 0.90 0.91 CP40 IGUAZU 380 190.00 197.00
+PIEDRA 6TA 145 75.32 116.00 4.10 0.20 0
+ARENA 706 369.54 325.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 43 ---
+Nro. Remito 24,929 0 Fecha 02/01/2026 Hora 15.51 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 520.00 0.90 0.91 CP40 IGUAZU 380 190.00 191.00
+PIEDRA 6TA 145 75.32 122.00 4.10 0.20 0
+ARENA 706 369.54 323.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+23
+REMITO MAESTRO
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 44 ---
+Nro. Remito 24,930 0 Fecha 02/01/2026 Hora 15.56 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.37 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 538.00 0.90 0.91 CP40 IGUAZU 380 190.00 192.00
+PIEDRA 6TA 145 75.32 57.00 4.10 0.20 0
+ARENA 706 369.54 369.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 45 ---
+Nro. Remito 24,931 0 Fecha 02/01/2026 Hora 16.03 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.35 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 573.00 0.90 0.91 CP40 IGUAZU 380 190.00 201.00
+PIEDRA 6TA 145 75.32 58.00 4.10 0.20 0
+ARENA 706 369.54 337.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+24
+REMITO MAESTRO
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 46 ---
+Nro. Remito 24,932 0 Fecha 02/01/2026 Hora 16.10 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.37 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 533.00 0.90 0.91 CP40 IGUAZU 380 190.00 193.00
+PIEDRA 6TA 145 75.32 110.00 4.10 0.20 0
+ARENA 706 369.54 319.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 47 ---
+Nro. Remito 24,933 0 Fecha 02/01/2026 Hora 16.28 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.50 Relac. Agua/Cem 0.37 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 522.45 571.00 0.90 0.91 CP40 IGUAZU 380 190.00 190.00
+PIEDRA 6TA 145 75.32 57.00 4.10 0.20 0
+ARENA 706 369.54 336.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 49.00 48.00 AD1
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+25
+REMITO MAESTRO
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 6
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 48 ---
+Nro. Remito 24,934 0 Fecha 02/01/2026 Hora 16.38 Hora Prog 11.03
+Orden Compr 9,999,999,999 Cliente 7 ALC 1X1
+Obra NN
+Hormigón FCK30 FCK30
+M3 del R 0.50 Relac. Agua/Cem 0.44 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,010 504.95 500.00 0.90 0.91 CP40 IGUAZU 330 165.00 164.00
+PIEDRA 6TA 200 103.89 157.00 4.10 0.20 0
+ARENA 780 408.27 359.00 5.00 0.30 0
+0 0
+0
+0
+AG1 140 48.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 3
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 49 ---
+Nro. Remito 24,935 0 Fecha 02/01/2026 Hora 16.43 Hora Prog 11.03
+Orden Compr 9,999,999,999 Cliente 7 ALC 1X1
+Obra NN
+Hormigón FCK30 FCK30
+M3 del R 0.50 Relac. Agua/Cem 0.43 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,010 504.95 504.00 0.90 0.91 CP40 IGUAZU 330 165.00 171.00
+PIEDRA 6TA 200 103.89 129.00 4.10 0.20 0
+ARENA 780 408.27 385.00 5.00 0.30 0
+0 0
+0
+0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+26
+REMITO MAESTRO
+AG1 140 48.00 47.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 4
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 50 ---
+Nro. Remito 24,936 0 Fecha 02/01/2026 Hora 16.49 Hora Prog 14.10
+Orden Compr 9,999,999,999 Cliente 9999999999 NN
+Obra NN
+Hormigón fck40 fck40
+M3 del R 0.40 Relac. Agua/Cem 0.38 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,045 417.96 455.00 0.90 0.91 CP40 IGUAZU 380 152.00 154.00
+PIEDRA 6TA 145 60.26 60.00 4.10 0.20 0
+ARENA 706 295.63 258.00 5.00 0.30 0
+0 0
+0
+0
+AG1 135 39.00 39.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 5
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 51 ---
+Nro. Remito 24,937 0 Fecha 02/01/2026 Hora 16.55 Hora Prog 11.03
+Orden Compr 9,999,999,999 Cliente 7 ALC 1X1
+Obra NN
+Hormigón FCK30 FCK30
+M3 del R 0.50 Relac. Agua/Cem 0.42 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,010 504.95 515.00 0.90 0.91 CP40 IGUAZU 330 165.00 171.00
+PIEDRA 6TA 200 103.89 123.00 4.10 0.20 0
+ARENA 780 408.27 374.00 5.00 0.30 0
+0 0
+0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+27
+REMITO MAESTRO
+0
+AG1 140 48.00 48.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 3
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 52 ---
+Nro. Remito 24,938 0 Fecha 02/01/2026 Hora 17.08 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.89 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 560.00 0.90 0.91 CP40 IGUAZU 270 135.00 146.00
+PIEDRA 6TA 260 135.06 157.00 4.10 0.20 0
+ARENA 630 329.76 338.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 30.00 109.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua:
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 53 ---
+Nro. Remito 24,939 0 Fecha 02/01/2026 Hora 17.13 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.51 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 599.00 0.90 0.91 CP40 IGUAZU 270 135.00 134.00
+PIEDRA 6TA 260 135.06 131.00 4.10 0.20 0
+ARENA 630 329.76 294.00 5.00 0.30 0
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+28
+REMITO MAESTRO
+0 0
+0
+0
+AG1 100 30.00 30.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 20
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 54 ---
+Nro. Remito 24,940 0 Fecha 02/01/2026 Hora 17.18 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.54 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 587.00 0.90 0.91 CP40 IGUAZU 270 135.00 134.00
+PIEDRA 6TA 260 135.06 114.00 4.10 0.20 0
+ARENA 630 329.76 327.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 30.00 33.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 20
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 55 ---
+Nro. Remito 24,941 0 Fecha 02/01/2026 Hora 17.25 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.57 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 598.00 0.90 0.91 CP40 IGUAZU 270 135.00 138.00
+Planta PLANTA 1
+Fecha Impresión 03/01/2026
+29
+REMITO MAESTRO
+PIEDRA 6TA 260 135.06 143.00 4.10 0.20 0
+ARENA 630 329.76 290.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 30.00 29.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 31
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
+
+Press Enter to see the next block...
+
+--- BLOCK 56 ---
+Nro. Remito 24,942 0 Fecha 02/01/2026 Hora 17.33 Hora Prog 06.52
+Orden Compr 9,999,999,999 Cliente 11 ALC 2X2
+Obra NN
+Hormigón FCK25 FCK25
+M3 del R 0.50 Relac. Agua/Cem 0.50 Anulado N
+Áridos 1 m3 Teórico Real Humedad Cementos 1 m3 Teórico Real
+PIEDRA 5TA 1,135 567.44 606.00 0.90 0.91 CP40 IGUAZU 270 135.00 136.00
+PIEDRA 6TA 260 135.06 110.00 4.10 0.20 0
+ARENA 630 329.76 312.00 5.00 0.30 0
+0 0
+0
+0
+AG1 100 30.00 30.00 AD1
+0 AD2
+0
+0
+Código Chofer: Agregó Agua: 20
+Código Camión: Despachante: SUPERVISOR
+
+--- END OF BLOCK ---
